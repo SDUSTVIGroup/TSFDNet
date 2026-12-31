@@ -134,7 +134,7 @@ python inference.py
 
 
 <p align="center">
-  <img src="image/Quantitative Comparison Results on the JL1, HRSCD, and Landsat-SCD Datasets.png" width="800">
+  <img src="image/Quantitative Comparison Results on the JL1, HRSCD,  and Landsat-SCD Datasets.png" width="800">
 </p>
 
 
